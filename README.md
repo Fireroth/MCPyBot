@@ -37,17 +37,8 @@ python3 core.py --host 192.168.1.42 --port 25567 --username MyBot
 ## Available commands
 By default, the bot responds to these commands using the configured prefix:
 
-- `!ping`
-- `!help`
-- `!pos`
-- `!health`
-- `!time`
-- `!uptime`
-- `!coinflip`
-- `!dice`
-- `!8ball`
-- `!say`
-- `!about`
+- `!ping`, `!help`, `!pos`, `!health`, `!time`, `!uptime`
+- `!coinflip`, `!dice`, `!8ball`, `!say`, `!about`
 
 If `HAS_OP` is set to `True`:
 
